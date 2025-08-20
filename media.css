@@ -1,0 +1,370 @@
+@media(max-width:1550px){
+
+    .sale-banner button{
+        left: 80%;
+        margin-top: 10%;
+        padding-top: 3px;
+        padding-bottom: 3px;
+        padding-left: 15px;
+        padding-right:15px;
+        font-size: 0.5rem;
+      }
+}
+@media(max-width:1100px){
+    .radio-btns{
+        margin-top: 25%;
+      
+      }
+    .app-banner img{
+        width: 78%;
+        height: 35%;
+        margin-top: 5px;
+      }
+      .app-banner h6{
+        margin-top: 5px;
+        font-size: 0.9rem;
+      }
+      
+      .buttons {
+        width: 40%;
+        padding: 5px;
+        border: 1px solid black;
+        font-size: 0.3rem;
+        margin-top: 2px;
+        margin-left: 5px;
+        border-radius: 10%;
+      }
+      .sale-banner button{
+        left: 80%;
+        margin-top: 240px;
+        padding-top: 3px;
+        padding-bottom: 3px;
+        padding-left: 15px;
+        padding-right:15px;
+        font-size: 0.5rem;
+      }
+}
+@media(max-width:850px){
+    #s-icon{
+        width: 5%;
+    }
+    .product p{
+        font-size: 0.5rem;
+      }
+      .app-banner img{
+        width: 78%;
+        height: 35%;
+        margin-top: 5px;
+      }
+      .app-banner h6{
+        margin-top: 5px;
+        font-size: 0.6rem;
+      }
+      
+      .buttons {
+        width: 40%;
+        padding: 5px;
+        border: 1px solid black;
+        font-size: 0.2rem;
+        margin-top: 2px;
+        margin-left: 5px;
+        border-radius: 10%;
+      }
+      .sale-banner button{
+        margin-top: 250px;
+        font-size: 0.3rem;
+        padding-left: 10px;
+        padding-right: 10px;
+
+      }
+      .cards-img img{
+        width: 3rem;
+        height: 2rem;
+      }
+      .cards-img{
+        margin-left: 1rem;
+      }
+      .follow-icon{
+        padding: 10px;
+        background-color: #b5b5b5;
+        font-size: 1rem;
+      }
+
+
+}
+@media(max-width:650px){
+    #s-icon{
+      width: 8%;
+    }
+    #info-bar a{
+        font-size: 0.3rem;
+    }
+    .product p{
+        font-size: 0.3rem;
+        margin: 5px;
+      }
+      .app-banner img{
+        width: 58%;
+        height: 25%;
+        margin-top: 5px;
+      }
+      .app-banner h6{
+        margin-top: 5px;
+        font-size: 0.4rem;
+      }
+      
+      .buttons {
+        width: 30%;
+        padding: 2px;
+        border: 1px solid black;
+        font-size: 0.2rem;
+        margin-top: 2px;
+        margin-left: 3px;
+        border-radius: 10%;
+      }
+      .radio-btns{
+         margin-top: 23%;
+      }
+      .sale-banner button{
+        margin-top: 240px;
+        font-size: 0.3rem;
+        padding-left: 6px;
+        padding-right: 6px;
+        left: 80%;
+
+      }
+      .sale-banner h4{
+        font-size: 1rem;
+        margin: 0;
+      }
+      .cards-img img{
+        width: 2.5rem;
+        height: 1.5rem;
+      }
+      .cards-img h6{
+        font-size: 0.7rem;
+      }
+      .card-imgs img{
+        width: 2.2rem;
+        height: 1.5rem;
+      }
+      .card-imgs h6{
+        font-size: 0.7rem;
+      }
+      .follow-icon{
+        padding: 3px;
+        background-color: #b5b5b5;
+        font-size: 0.70rem;
+      }
+      .footer-info {
+        font-size: 0.3rem;
+        margin: 5px;
+        font-weight: 500;
+        color: #757575;
+      }
+      .follow-icon a{
+        padding-right: 0.5rem;
+      }
+      #payment-methods{
+        margin-top: 1rem;
+      }
+}
+@media(max-width:450px){
+    #info-bar a{
+        font-size: 0.2rem;
+        padding-right: 15px;
+    }
+    #s-icon{
+        width: 10%;
+    }
+    #cart{
+        font-size: 1.5rem;
+        margin-left: 5px;
+    }
+    #searchbox{
+        width: 35%;
+        margin-left: 5px;
+    }
+    #logo{
+        width: 4rem;
+        height: 3rem;
+       padding: 0;
+    }
+    .product p{
+        font-size: 0.2rem;
+        margin: 2px;
+      }
+      .radio-btns{
+        margin-top: 22%;
+      }
+      .app-banner img{
+        width: 58%;
+        height: 25%;
+        margin-top: 2px;
+      }
+      .app-banner h6{
+        margin-top: 2px;
+        font-size: 0.3rem;
+      }
+      .hero-side{
+        margin-left: 5px;
+      }
+      .buttons {
+        width: 35%;
+        padding: 1px;
+        border: 1px solid black;
+        font-size: 0.1rem;
+        margin-top: 2px;
+        margin-left: 2px;
+        border-radius: 10%;
+      }
+      .sale-banner button{
+        margin-top: 250px;
+        font-size: 0.2rem;
+        padding-left: 6px;
+        padding-right: 6px;
+        left: 85%;
+
+      }
+      .cards-img img{
+        width: 1.8rem;
+        height: 1.1rem;
+      }
+      .cards-img h6{
+        font-size: 0.5rem;
+      }
+      .card-imgs img{
+        width: 1.8rem;
+        height: 1.1rem;
+      }
+      .card-imgs h6{
+        font-size: 0.5rem;
+      }
+      .follow-icon{
+        padding: 3px;
+        background-color: #b5b5b5;
+        font-size: 0.50rem;
+      }
+      .footer-info {
+        font-size: 0.2rem;
+        margin: 5px;
+        font-weight: 300;
+        color: #757575;
+      }
+      .follow-icon a{
+        padding-right: 0.3rem;
+      }
+      #footer-h6{
+        font-size: 0.5rem;
+      }
+}
+@media(max-width:350px){
+    #info-bar a{
+        padding-right: 4px;
+    }
+    #s-icon{
+        width: 10%;
+    }
+    #cart{
+        font-size: 1rem;
+        margin-left: 5px;
+    }
+    #searchbox{
+        width: 27%;
+        margin-left: 5px;
+        padding-left: 5px;
+    }
+    #logo{
+        width: 4rem;
+        height: 2.7rem;
+       padding: 0;
+    }
+    .product p{
+        font-size: 0.1rem;
+        margin: 0;
+      }
+      .sale-banner button{
+        margin-top: 250px;
+        font-size: 0.2rem;
+        padding-left: 6px;
+        padding-right: 6px;
+        left: 85%;
+
+      }
+      .radio-btns{
+        margin-top: 22%;
+      }
+      .radio-btns input{
+        height: 0.40rem;
+        width: 0.40rem;
+    }
+    .app-banner img{
+        width: 48%;
+        height: 20%;
+        margin-top: 0px;
+      }
+      .app-banner h6{
+        margin-top: 0px;
+        font-size: 0.2rem;
+      }
+      .hero-side{
+        margin-left: 5px;
+        padding: 1px;
+      }
+      .buttons {
+        width: 30%;
+        padding:0.04rem;
+        border: 1px solid black;
+        font-size: 0.08rem;
+        margin-top: 0px;
+        margin-left: 1px;
+        border-radius: 10%;
+      }
+
+}
+@media(max-width:220px){
+
+    #s-icon{
+        width: 15%;
+    }
+    #cart{
+        font-size: 0.7rem;
+        margin-left: 2px;
+    }
+    #searchbox{
+        width: 25%;
+        margin-left: 5px;
+    }
+    #logo{
+        width: 2rem;
+        height: 1.5rem;
+       padding: 0;
+    }
+    .radio-btns{
+        margin-top: 19%;
+      }
+      .radio-btns input{
+        height: 0.40rem;
+        width: 0.40rem;
+    }
+    .cards-img img{
+      width: 1rem;
+      height: 0.7rem;
+    }
+    .cards-img h6{
+      font-size: 0.3rem;
+    }
+    .card-imgs img{
+      width: 1rem;
+      height: 0.7rem;
+    }
+    .card-imgs h6{
+      font-size: 0.3rem;
+    }
+}
+/** hover section start**/
+
+.product:hover{
+  /* border: 2px solid rgb(103, 102, 102); */
+ box-shadow: 5px 5px 5px 5px rgba(0, 0, 0,0.2);
+}
